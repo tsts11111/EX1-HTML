@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shinchan - Homepage</title>
+</head>
+<body>
+    <!-- 页面头部 -->
+    <header>
+        <!-- 顶部横幅图 -->
+        <img src="assets/shin-chan-banner.jpg" alt="Crayon Shinchan Banner">
+        <h1>Shinchan</h1>
+        <!-- 标题配图 -->
+        <img src="assets/naughtiest-son.jpg" alt="THE NAUGHTIEST Boy In Town">
+        <p>CRAY SHINCHAN THE NAUGHTIEST Boy In Town</p>
+    </header>
+
+    <main>
+        <!-- 游戏介绍区域 -->
+        <section>
+            <h2>Shinchan: Shiro and the Coal Town</h2>
+            <p>(Available on: Nintendo Switch and Windows PC)</p>
+            <!-- 游戏宣传视频（适配你的mp4格式） -->
+            <video controls poster="assets/shinchan-coal-town-poster.jpg">
+                <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+                0:00 / 1:38
+            </video>
+        </section>
+
+        <!-- 角色介绍区域 -->
+        <section>
+            <h2>The Characters</h2>
+            
+            <div>
+                <img src="assets/character-shinchan.png" alt="Shinnosuke Nohara (Shinchan)">
+                <h3>Shinnosuke Nohara (Shinchan)</h3>
+                <p>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-misae.webp" alt="Misae Nohara (Mom)">
+                <h3>Misae Nohara (Mom)</h3>
+                <p>Shinchan’s short-tempered but loving mother, always trying to keep him in line.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-hiroshi.webp" alt="Hiroshi Nohara (Dad)">
+                <h3>Hiroshi Nohara (Dad)</h3>
+                <p>The laid-back father who works at a company and enjoys his evening beer.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-himawari.png" alt="Himawari (Sister)">
+                <h3>Himawari (Sister)</h3>
+                <p>The youngest of the Noharas. Loves shiny objects and brandname goods. Smiles sideways, like Shinchan.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-shiro.png" alt="Yukino Nohara (Shiro)">
+                <h3>Yukino Nohara (Shiro)</h3>
+                <p>The family dog - small, fluffy, and sometimes the most sensible member of the household.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-toru-kazama.webp" alt="Toru Kazama">
+                <h3>Toru Kazama</h3>
+                <p>The smart and responsible friend of Shinchan, often the voice of reason in the group.</p>
+            </div>
+
+            <div>
+                <img src="assets/character-masao-sato.webp" alt="Masao Sato">
+                <h3>Masao Sato</h3>
+                <p>Shinchan's timid and kind-hearted friend, who loves drawing manga.</p>
+            </div>
+        </section>
+
+        <!-- 表单区域（完全符合作业要求） -->
+        <section>
+            <h2>Who's your favorite?</h2>
+            <form>
+                <div>
+                    <p>Who's your favorite character?</p>
+                    <input type="radio" id="shinchan" name="favorite-character" value="shinchan">
+                    <label for="shinchan">Shinchan</label>
+                </div>
+
+                <div>
+                    <label for="other-character">Character not in the list? Write their name below:</label>
+                    <br>
+                    <label for="other-character">Your other favourite character:</label>
+                    <input type="text" id="other-character" name="other-character" placeholder="Enter character name">
+                </div>
+
+                <div>
+                    <label for="like-reason">Why do you like this character?</label>
+                    <br>
+                    <p>State your reasons in a couple of lines...</p>
+                    <textarea id="like-reason" name="like-reason" rows="4" cols="50"></textarea>
+                </div>
+
+                <div>
+                    <h3>Tell us a bit more about yourself</h3>
+                    <div>
+                        <label for="username">Your Name:</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your name">
+                    </div>
+                    <br>
+                    <div>
+                        <label>Your Gender:</label>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="birth">Your Date of Birth:</label>
+                        <input type="text" id="birth" name="birth" placeholder="dd.mm.yyyy">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">Your Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                    </div>
+                </div>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Programming4</p>
+        <p>Get in touch with us: <a href="mailto:shinchan-lovers@justlearninghtml.com">shinchan-lovers@justlearninghtml.com</a></p>
+    </footer>
+</body>
+</html>
